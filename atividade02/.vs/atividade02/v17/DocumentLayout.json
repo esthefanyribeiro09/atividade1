@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GitHubEsthefany\\projetobasico\\atividade1\\atividade02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C31F3188-C28A-4004-98CF-8F95BD8E4E97}|atividade02\\atividade02.csproj|e:\\githubesthefany\\projetobasico\\atividade1\\atividade02\\atividade02\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C31F3188-C28A-4004-98CF-8F95BD8E4E97}|atividade02\\atividade02.csproj|solutionrelative:atividade02\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\GitHubEsthefany\\projetobasico\\atividade1\\atividade02\\atividade02\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "atividade02\\Pages\\Index.cshtml",
+              "ToolTip": "E:\\GitHubEsthefany\\projetobasico\\atividade1\\atividade02\\atividade02\\Pages\\Index.cshtml",
+              "RelativeToolTip": "atividade02\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T18:57:28.831Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
